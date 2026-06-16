@@ -24,7 +24,7 @@ export function getNavDisplayIcon(
       style: {
         width: "1.25rem",
         height: "1.25rem",
-        color: isActive ? "var(--primary-foreground)" : "var(--foreground)",
+        color: isActive ? "var(--primary-foreground)" : "#a60000",
       },
       "aria-hidden": true,
     });
